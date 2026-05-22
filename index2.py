@@ -1,3 +1,7 @@
+
+# Install required libraries first:
+# pip install SpeechRecognition pydub librosa soundfile pyaudio
+
 import os
 import sys
 from datetime import datetime 
